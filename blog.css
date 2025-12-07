@@ -1,0 +1,123 @@
+@media screen and (min-width:894px) {
+.navbar {
+        button {
+            margin: 0 10px;
+            padding: 10px 20px;
+            font-size: 16px;
+        }
+    }
+    h1{
+        font-size: 48px;
+    }
+}
+.notepad{
+    display:flex;
+    flex-direction: row;
+    align-items: space-between;
+    padding-top:85px;
+    padding-left:10px;
+    margin:10px;
+    margin-top:auto;
+    h2{
+    font-size:24px;}
+    p{
+    font-size:15px;
+    }
+.blog-post{
+    max-block-size: 200px;
+    max-inline-size: 300px;
+}
+}
+@media screen and (max-width:893px) {
+.navbar {
+        button {
+            margin: 0 0;
+            padding: 4px 8px;
+            font-size: 12px;
+        }
+    }
+    h1{
+        font-size: 32px;
+    }
+.notepad{
+    display:flex;
+    flex-direction: column;
+    padding-top:70px;
+    padding-left:20px;
+    h2{
+    font-size:18px;}
+    p{
+    font-size:14px;
+    }
+}
+.blog-post{
+    max-block-size: 202px;
+    max-inline-size: 300px;
+}
+}
+body {
+    background-image: url('bg.jfif');
+    background-size: cover;
+    background-attachment: fixed;
+}
+.navbar {
+    display: flex;
+    justify-content: center;
+    padding: 10px;
+
+    button {
+        background-color: rgb(159, 223, 219);
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        border-radius: 5px;
+        color: rgb(0, 0, 0);
+        cursor: pointer;
+        transition: background-color 0.3s;
+        box-shadow: 0 0 10px rgb(6, 218, 255);
+
+        &:hover {
+            background-color: rgba(0, 17, 110, 0.4);
+        }
+    }
+}
+footer {
+    text-align: center;
+    color: white;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: lighter;
+    margin-top: 20px;
+}
+h1{
+    font-family: 'Vipnagorgialla', sans-serif;
+        font-weight: lighter;
+        font-style: italic;
+        color: rgb(6, 218, 255);
+        text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+        margin-top: 10px;
+}
+.notepad {
+    background-image: url('notepad.jfif');
+    background-size: cover;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    flex-wrap: wrap;
+}
+.blog-post {
+    background-color: rgba(255, 255, 255, 0.8);
+    border-radius: 10px;
+    padding: 20px;
+    margin-bottom: 20px;
+    margin:20px;
+    box-shadow: 0 4px 8px rgb(21, 153, 177);
+    background-color: rgb(231, 248, 255);
+    h2{
+        color: rgb(6, 63, 73);
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+    font-family: 'Vipnagorgialla', sans-serif;
+    box-shadow:rgb(21, 153, 177) 0px 0px 5px;
+    background-color:rgb(167, 242, 255);
+    }
+    img{
+        width:40px;
+        height:auto;
+        float:right;
+    }
+}

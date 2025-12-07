@@ -1,0 +1,141 @@
+@media screen and (min-width:894px) {
+    .navbar {
+        button {
+            margin: 0 10px;
+            padding: 10px 20px;
+            font-size: 16px;
+        }
+    }
+
+    h1 {
+        font-size: 48px;
+       }
+    .projects1{
+        background-position: 0px 270px;
+    }
+    .projects2{
+        background-position: 0px 450px;
+    }
+    .projects3{
+        background-position: 0px 300px;
+    }
+}
+
+@media screen and (max-width:893px) {
+    .navbar {
+        button {
+            margin: 0 0;
+            padding: 4px 8px;
+            font-size: 12px;
+        }
+    }
+
+    h1 {
+        font-size: 32px;
+    }
+}
+
+body {
+    background-image: url('bg.jfif');
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+.navbar {
+    display: flex;
+    justify-content: center;
+    padding: 10px;
+
+    button {
+        background-color: rgb(159, 223, 219);
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        border-radius: 5px;
+        color: rgb(0, 0, 0);
+        cursor: pointer;
+        transition: background-color 0.3s;
+        box-shadow: 0 0 10px rgb(6, 218, 255);
+
+        &:hover {
+            background-color: rgba(0, 17, 110, 0.4);
+        }
+    }
+}
+
+footer {
+    text-align: center;
+    color: white;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: lighter;
+    margin-top: 20px;
+}
+
+h1 {
+    font-family: 'Vipnagorgialla', sans-serif;
+    font-family: 'Vipnagorgialla', sans-serif;
+    font-weight: lighter;
+    font-style: italic;
+    color: rgb(6, 218, 255);
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+    margin-top: 10px;
+}
+
+.notepad {
+    background-image: url('notepad.jfif');
+    background-size: cover;
+    padding: 80px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.projects1, .projects2, .projects3 {
+    background-color: rgba(255, 255, 255, 0.8);
+    border-radius: 10px;
+    padding: 20px;
+    margin-bottom: 20px;
+    h2{
+    color: rgb(6, 218, 255);
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+    font-family: 'Vipnagorgialla', sans-serif;
+    }
+    a{
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        color: rgb(0, 217, 255);
+        text-decoration: none;
+        font-weight: bold;
+    }
+    a:hover{
+        text-decoration: underline;
+        color: rgb(4, 0, 255);
+    }
+    p{
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        color: rgb(183, 244, 255);
+    }
+}
+.projects1{
+    background-image: url(https://cybrancee.com/blog/wp-content/uploads/2025/09/discordTechnologyBanner.jpg);
+    background-size: cover;
+    background-color: rgb(117, 209, 209);
+    background-blend-mode: multiply;
+    margin-top:20px;
+}
+.projects1:hover, .projects2:hover, .projects3:hover {
+    box-shadow: 0 0 15px rgb(6, 218, 255);
+    background-color: rgb(141, 242, 255);
+    background-blend-mode: hard-light;
+    h2{
+        color: rgb(255, 255, 255);
+    }
+}
+.projects2{
+    background-image: url(https://cdn.activestate.com/wp-content/uploads/2021/12/python-coding-mistakes.jpg);
+    background-size: cover;
+    background-color: rgb(117, 209, 209);
+    background-blend-mode: multiply;
+    margin-top:20px;
+}
+.projects3{
+    background-image: url(https://www.shutterstock.com/image-illustration/multiple-databases-placed-on-relational-600nw-2258134005.jpg);
+    background-size: cover;
+    background-color: rgb(117, 209, 209);
+    background-blend-mode: multiply;
+    margin-top:20px;
+}
